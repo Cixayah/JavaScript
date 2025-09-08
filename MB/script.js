@@ -40,11 +40,6 @@ const createActivityItem = (activityList) => {
     </div>`
 }
 
-
-
-
-
-
 const section = document.querySelector("section");
 for (let activity of activityList) {
     section.innerHTML += createActivityItem(activity);
